@@ -5,7 +5,7 @@
         1. [主播功能](https://github.com/Jungle68/ZBSmartLiveSDK/wiki/智播云通讯文档说明#1-主播功能)
         2. [直播间](https://github.com/Jungle68/ZBSmartLiveSDK/wiki/智播云通讯文档说明#2-直播间)
         3. [用户直播信息](https://github.com/Jungle68/ZBSmartLiveSDK/wiki/智播云通讯文档说明#3-用户直播信息)
-       4. [回放](https://github.com/Jungle68/ZBSmartLiveSDK/wiki/智播云通讯文档说明#4-回放 [未完成])
+       4. [回放](https://github.com/Jungle68/ZBSmartLiveSDK/wiki/智播云通讯文档说明#4-回放-未完成)
        5. [搜索](https://github.com/Jungle68/ZBSmartLiveSDK/wiki/智播云通讯文档说明#5-搜索)
        6. [图片获取规则](https://github.com/Jungle68/ZBSmartLiveSDK/wiki/智播云通讯文档说明#图片获取规则)
        7. [错误码对照表](https://github.com/Jungle68/ZBSmartLiveSDK/wiki/智播云通讯文档说明#错误代码对照表)
