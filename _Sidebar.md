@@ -2,7 +2,7 @@
 - [ZBCloud 通讯文档](https://github.com/Jungle68/ZBSmartLiveSDK/wiki/智播云通讯文档说明)
     - [ZBCloud 通讯示例代码](https://github.com/Jungle68/ZBSmartLiveSDK/wiki/智播云通讯文档说明#示例代码)
     - [ZBCloud 文档](https://github.com/Jungle68/ZBSmartLiveSDK/wiki/智播云通讯文档说明#接口文档)
-        1. [主播功能](https://github.com/Jungle68/ZBSmartLiveSDK/wiki/智播云通讯文档说明#### 1. 主播功能)
+        1. [主播功能](https://github.com/Jungle68/ZBSmartLiveSDK/wiki/智播云通讯文档说明#1-主播功能)
         2. [直播间](https://github.com/Jungle68/ZBSmartLiveSDK/wiki/智播云通讯文档说明#直播间)
         3. [用户直播信息](https://github.com/Jungle68/ZBSmartLiveSDK/wiki/智播云通讯文档说明#用户直播信息)
        4. [回放](https://github.com/Jungle68/ZBSmartLiveSDK/wiki/智播云通讯文档说明#回放)
