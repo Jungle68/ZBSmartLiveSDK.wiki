@@ -432,11 +432,11 @@ public class MessageExt implements Serializable {
     }
 ```
 
-|名字|类型|必须|说明|
+| 名字 | 类型 | 必须 | 说明 |
 | :----: | :----: | :----: |
-|ZBUSID  | String| 否|消息发送者的usid|
-|customID  | int| 是|自定义消息type,用户区分自定消息类型|
-|custom  | Object| 否|自定义消息内容|
+|ZBUSID  | String| 否 | 消息发送者的usid |
+|customID  | int| 是 | 自定义消息type,用户区分自定消息类型 |
+|custom  | Object| 否| 自定义消息内容  |
 
 
 
@@ -445,7 +445,7 @@ public class MessageExt implements Serializable {
 type规定说明：
     
 |  值  |  类型  |中文描述|
-| :----: | :----: | :----: |``
+| :----: | :----: | :----: |
 | 0  | int  | 文本消息|
 | 1  | int  | 图片类型消息|
 | 2  | int  | 声音类型消息|
@@ -461,9 +461,10 @@ type规定说明：
 
 <font color="red">注意：</font>当用户被主播禁言后，0-127的消息是会被屏蔽掉
 
+
 customId说明：
 
-|  值  |  类型  |中文描述|
+|  值  |  类型  | 中文描述 |
 | :---- :| :----: |:----:|
 |50000 ~ 59999|int|聊天室相关的|
 |50100|int|点赞的消息|
@@ -482,7 +483,7 @@ customId说明：
 
 点赞value规定说明：
 
-|  值  |  类型  |中文描述|
+|  值  |  类型  | 中文描述 |
 | :----: | :----: | :----: |
 |200|int|0xfee617色值的桃心|
 |201|int|0x54b98e色值的桃心|
@@ -510,6 +511,8 @@ IMConfig属性说明
 | serial  | int  | 希望服务器返回的数据类型是json，还是msgpck,默认为msgpack  |
 | comprs | int| 客户端支持的压缩方式:不支持,deflate,zlib,gzip，默认zlib压缩 |
 | web_socket_authority | String|im服务器的地址("ws://host:prot")|
+
+
 
 
 
