@@ -436,7 +436,7 @@ public class MessageExt implements Serializable {
 type规定说明：
     
 |  值  |  类型  |中文描述|
-| :-- :| :--: |:--:|
+| :---- :| :----: |:----:|
 | 0  | int  | 文本消息|
 | 1  | int  | 图片类型消息|
 | 2  | int  | 声音类型消息|
@@ -446,11 +446,13 @@ type规定说明：
 | 6  | int  | 文件类型消息|
 | 100  | int  | 用户自定义消息，被禁言时会被屏蔽|
 | 210  | int  | 用户自定义消息，被禁言时不会被屏蔽|
+
 <font color="red">注意：</font>当用户被主播禁言后，0-127的消息是会被屏蔽掉
 
 customId说明：
+
 |  值  |  类型  |中文描述|
-| :-- :| :--: |:--:|
+| :---- :| :----: |:----:|
 |50000 ~ 59999|int|聊天室相关的|
 |50100|int|点赞的消息|
 |50200|int|IM礼物消息|
@@ -464,8 +466,9 @@ customId说明：
 |0000 ~ 9999|int|给SDK的用户自定义消息时,必须设置 CUSTOM_ID = 0000 - 9999|
 
 点赞value规定说明：
+
 |  值  |  类型  |中文描述|
-| :-- :| :--: |:--:|
+| :---- :| :----: |:----:|
 |200|int|0xfee617色值的桃心|
 |201|int|0x54b98e色值的桃心|
 |202|int|0x47b5da色值的桃心|
@@ -485,7 +488,7 @@ public class IMConfig implements Serializable {
 IMConfig属性说明
 
 |  名字  | 类型  |	说明|
-| :--: | :--: | :--: |
+| :----: | :----: | :----: |
 | imUid | int  | IM通信的id |
 | token | String| IM通信的密码 |
 | serial  | int  | 希望服务器返回的数据类型是json，还是msgpck,默认为msgpack  |
@@ -493,10 +496,12 @@ IMConfig属性说明
 | web_socket_authority | String|im服务器的地址("ws://host:prot")|
 
 
+
 ---
+
 ## 错误码
 |  错误代码  | 错误代码类别  |	详细描述|
-| :--: | :--: |:--:|
+| :----: | :----: |:----:|
 | 1000  | server err | 服务器发生了未知的异常，导致处理中断|
 | 1010  | application err | 无效的数据包|
 | 1011  | application err | 无效的数据包类型|
