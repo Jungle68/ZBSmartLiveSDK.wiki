@@ -419,6 +419,10 @@ Message属性说明
 |is_read  | boolean| 否|消息是否被查看了|
 |seq  | int| 否|消息序号，实时消息没有，用户消息必答|
 
+
+
+
+
 MessageExt属性说明
 ```java
 public class MessageExt implements Serializable {
@@ -435,10 +439,13 @@ public class MessageExt implements Serializable {
 |custom  | Object| 否|自定义消息内容|
 
 
+
+
+
 type规定说明：
     
 |  值  |  类型  |中文描述|
-| :----: | :----: | :----: |
+| :----: | :----: | :----: |``
 | 0  | int  | 文本消息|
 | 1  | int  | 图片类型消息|
 | 2  | int  | 声音类型消息|
@@ -448,6 +455,9 @@ type规定说明：
 | 6  | int  | 文件类型消息|
 | 100  | int  | 用户自定义消息，被禁言时会被屏蔽|
 | 210  | int  | 用户自定义消息，被禁言时不会被屏蔽|
+
+
+
 
 <font color="red">注意：</font>当用户被主播禁言后，0-127的消息是会被屏蔽掉
 
@@ -467,6 +477,9 @@ customId说明：
 |70000 ~ 79999|int|群聊相关的|
 |0000 ~ 9999|int|给SDK的用户自定义消息时,必须设置 CUSTOM_ID = 0000 - 9999|
 
+
+
+
 点赞value规定说明：
 
 |  值  |  类型  |中文描述|
@@ -475,6 +488,7 @@ customId说明：
 |201|int|0x54b98e色值的桃心|
 |202|int|0x47b5da色值的桃心|
 |203|int|0xfb667d色值的桃心|
+
 
 
 ### 2. IMConfig介绍
