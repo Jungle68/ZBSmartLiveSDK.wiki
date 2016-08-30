@@ -402,7 +402,7 @@ public class Message implements Serializable {
 Message属性说明
 
 | 名字 | 类型 | 必须 | 说明 |
-| :----: | :----: | :----: |
+| :----: | :----: | :----: |:----: |
 | uid  | int | 否 | 消息发送者的im_uid;发送者不需要填写 |
 | cid  | int | 是 | 消息要发送到的会话ID  |
 | to  | List<Integer>| 否 |  指定消息的具体接收者uid(int类型)；如果没有此项，消息将发送给会话中所有成员，如果是系统会话消息并且没有指定uid列表，将发往全部已注册用户。**注意：**因私有会话成员只有两个（自己和对方），所以不支持此参数  |
@@ -433,7 +433,7 @@ public class MessageExt implements Serializable {
 ```
 
 |  值  |  类型  | 是否必须| 中文描述 |
-| :----: | :----: | :----: |
+| :----: | :----: | :----: | :----: |
 | ZBUSID  | String| 否 | 消息发送者的usid |
 | customID  | int| 是 | 自定义消息type,用户区分自定消息类型 |
 | custom  | Object| 否| 自定义消息内容  |
@@ -462,7 +462,7 @@ type规定说明：
 <font color="red">注意：</font>当用户被主播禁言后，0-127的消息是会被屏蔽掉
 
 
-customId说明：
+  customId说明：
 |  值  |  类型  | 中文描述 |
 | :----: | :----: | :----: |
 | 50000 ~ 59999 | int | 聊天室相关的 |
