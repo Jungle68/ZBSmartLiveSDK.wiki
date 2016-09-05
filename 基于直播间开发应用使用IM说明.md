@@ -9,7 +9,7 @@
 <font color="red">注意：</font>确保主播已经进入主播间
 发送自定义消息
 ```java
-ZBStreamingClient.getInstance().sendMessage(boolean isEnable, Object jsonstr, int customId) ;
+ZBStreamingClient.getInstance().sendMessage(boolean isEnable, Map params, int customId) ;
 //或者
 ZBStreamingClient.getInstance().sendMessage(Message); 
 ```
@@ -19,7 +19,7 @@ ZBStreamingClient.getInstance().sendMessage(Message);
 <font color="red">注意：</font>确保用户已经进入主播间
 发送自定义消息
 ```java
-ZBPlayClient.getInstance().sendMessage(boolean isEnable, Object jsonstr, int customId) ;
+ZBPlayClient.getInstance().sendMessage(boolean isEnable, Map params, int customId) ;
 //或者
 ZBPlayClient.getInstance().sendMessage(Message); 
 ```
