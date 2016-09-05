@@ -234,7 +234,7 @@ message类型为[Message](#Message介绍)
      * @return       Message
      
      */
-   MessageBuilder.createMessage(int msgid,int cid, List<Integer> uids,boolean rt, String text, String ZBUSID, int customID, Object ext,boolean isEnable) 
+   MessageBuilder.createMessage(int msgid,int cid, List<Integer> uids,boolean rt, String text, String ZBUSID, int customID, Map ext,boolean isEnable) 
     
 ```
 
@@ -264,7 +264,7 @@ client.sendTextMsg(text);
 ```
 ##### 6. 发送礼物消息
 ```java
-client.sendGiftMessage(Object jsonstr);
+client.sendGiftMessage(Map jsonstr);
 ```
 ##### 7. 点赞，value查看[value规定说明](#value规定说明)
 ```java
@@ -279,10 +279,10 @@ client.sendAttention();
   /**
      * 发送自定义消息
      * @param isEnable  被禁言时，会不会屏蔽，true为可用，不屏蔽
-     * @param jsonstr   可自定义JavaBean，自己对应解析，返回的Message中的Object为Json格式的字符串
+     * @param jsonstr   可自定义JavaBean，自己对应解析，返回的Message中的Map为键值对存在
      * @param customId  自定义消息类型
      */
-client.sendMessage(boolean isEnable, Object jsonstr, int customId);
+client.sendMessage(boolean isEnable, Map jsonstr, int customId);
 ```
 ##### 10. 自己加入聊天室通知其他人
 ```java
@@ -428,7 +428,7 @@ MessageExt属性说明
 public class MessageExt implements Serializable {
     public String ZBUSID;
     public int customID;
-    public Object custom;
+    public Map custom;
     }
 ```
 
@@ -436,7 +436,7 @@ public class MessageExt implements Serializable {
 | :----: | :----: | :----: | :----: |
 | ZBUSID  | String| 否 | 消息发送者的usid |
 | customID  | int| 是 | 自定义消息type,用户区分自定消息类型 |
-| custom  | Object| 否| 自定义消息内容  |
+| custom  | Map| 否| 自定义消息内容,以键值对的形式存在|
 
 
 
